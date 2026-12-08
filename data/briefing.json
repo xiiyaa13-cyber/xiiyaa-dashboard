@@ -170,9 +170,21 @@
     },
     {
       "name": "Digital Assets",
-      "direction": "flat",
-      "description": "Fear & Greed for sentiment.",
+      "direction": "down",
+      "description": "BTC -0.61%, ETH -1.19%. Fear & Greed for sentiment.",
       "tickers": [
+        {
+          "symbol": "BTC/USD",
+          "name": "Bitcoin",
+          "price": 47209,
+          "changePct": -0.6114017466711857
+        },
+        {
+          "symbol": "ETH/USD",
+          "name": "Ethereum",
+          "price": 1427.67,
+          "changePct": -1.1922294317443431
+        },
         {
           "symbol": "DOGE",
           "name": "Dogecoin"
@@ -386,6 +398,6 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-08T02:49:29.876Z",
+  "updatedAt": "2026-12-08T23:56:39.242Z",
   "date": "2026-12-08"
 }
