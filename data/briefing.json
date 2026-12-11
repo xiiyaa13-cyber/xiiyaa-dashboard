@@ -170,20 +170,20 @@
     },
     {
       "name": "Digital Assets",
-      "direction": "up",
-      "description": "BTC +3.15%, ETH +4.21%. Fear & Greed for sentiment.",
+      "direction": "down",
+      "description": "BTC -4.46%, ETH -2.92%. Fear & Greed for sentiment.",
       "tickers": [
         {
           "symbol": "BTC/USD",
           "name": "Bitcoin",
-          "price": 48884,
-          "changePct": 3.147361781065234
+          "price": 46561,
+          "changePct": -4.458614301456364
         },
         {
           "symbol": "ETH/USD",
           "name": "Ethereum",
-          "price": 1480.66,
-          "changePct": 4.209612812743793
+          "price": 1440.67,
+          "changePct": -2.9164662514773654
         },
         {
           "symbol": "DOGE",
@@ -398,6 +398,6 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-10T03:58:08.640Z",
-  "date": "2026-12-10"
+  "updatedAt": "2026-12-11T06:26:07.138Z",
+  "date": "2026-12-11"
 }
