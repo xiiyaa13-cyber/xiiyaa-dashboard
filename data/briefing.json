@@ -2,7 +2,7 @@
   "bigPicture": "Markets are consolidating. Add NEWS_API_KEY for live headlines. See README for setup.",
   "marketMood": "Risk-off",
   "fearGreed": {
-    "value": 10,
+    "value": 13,
     "label": "Extreme Fear"
   },
   "trendingNews": [
@@ -171,19 +171,19 @@
     {
       "name": "Digital Assets",
       "direction": "up",
-      "description": "BTC +3.97%, ETH +2.75%. Fear & Greed for sentiment.",
+      "description": "BTC +3.02%, ETH +1.58%. Fear & Greed for sentiment.",
       "tickers": [
         {
           "symbol": "BTC/USD",
           "name": "Bitcoin",
-          "price": 46997,
-          "changePct": 3.9715605258731976
+          "price": 48434,
+          "changePct": 3.0211277117351716
         },
         {
           "symbol": "ETH/USD",
           "name": "Ethereum",
-          "price": 1512.69,
-          "changePct": 2.7540436693598918
+          "price": 1537.32,
+          "changePct": 1.5798122506901908
         },
         {
           "symbol": "DOGE",
@@ -398,6 +398,6 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-23T19:29:02.237Z",
-  "date": "2026-12-23"
+  "updatedAt": "2026-12-24T19:25:59.670Z",
+  "date": "2026-12-24"
 }
